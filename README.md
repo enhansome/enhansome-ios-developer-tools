@@ -74,20 +74,20 @@
 
 ## Command Line Tool
 
-* [oh-my-zsh](https://github.com/robbyrussell/oh-my-zsh/) ⭐ 190,898 | 🐛 112 | 🌐 Shell | 📅 2026-11-29 A delightful community-driven (with 1,300+ contributors) framework for managing your zsh configuration.
-* [tmux](https://github.com/tmux/tmux) ⭐ 50,692 | 🐛 27 | 🌐 C | 📅 2026-11-29 tmux is a "terminal multiplexer", it enables a number of terminals (or windows)
+* [oh-my-zsh](https://github.com/robbyrussell/oh-my-zsh/) ⭐ 190,958 | 🐛 112 | 🌐 Shell | 📅 2026-11-29 A delightful community-driven (with 1,300+ contributors) framework for managing your zsh configuration.
+* [tmux](https://github.com/tmux/tmux) ⭐ 50,712 | 🐛 31 | 🌐 C | 📅 2026-11-30 tmux is a "terminal multiplexer", it enables a number of terminals (or windows)
   to be accessed and controlled from a single terminal.
-* [brew](https://github.com/Homebrew/brew) ⭐ 50,477 | 🐛 12 | 🌐 Ruby | 📅 2026-11-29 🍺 The missing package manager for macOS
-* [cloc](https://github.com/AlDanial/cloc) ⭐ 23,697 | 🐛 26 | 🌐 Perl | 📅 2026-11-28 cloc counts blank lines, comment lines, and physical lines of source code in many programming languages.
-* [autojump](https://github.com/wting/autojump) ⭐ 16,963 | 🐛 230 | 🌐 Python | 📅 2025-02-27 A cd command that learns - easily navigate directories from the command line
-* [XcodeGen](https://github.com/yonaskolb/XcodeGen) ⭐ 8,987 | 🐛 379 | 🌐 Swift | 📅 2026-11-26 A Swift command line tool for generating your Xcode project
-* [SwiftFormat](https://github.com/nicklockwood/SwiftFormat) ⭐ 8,961 | 🐛 297 | 🌐 Swift | 📅 2026-11-27 A code library and command-line formatting tool for reformatting Swift code
+* [brew](https://github.com/Homebrew/brew) ⭐ 50,487 | 🐛 12 | 🌐 Ruby | 📅 2026-11-30 🍺 The missing package manager for macOS
+* [cloc](https://github.com/AlDanial/cloc) ⭐ 23,700 | 🐛 29 | 🌐 Perl | 📅 2026-11-28 cloc counts blank lines, comment lines, and physical lines of source code in many programming languages.
+* [autojump](https://github.com/wting/autojump) ⭐ 16,964 | 🐛 230 | 🌐 Python | 📅 2025-02-27 A cd command that learns - easily navigate directories from the command line
+* [XcodeGen](https://github.com/yonaskolb/XcodeGen) ⭐ 8,992 | 🐛 379 | 🌐 Swift | 📅 2026-11-26 A Swift command line tool for generating your Xcode project
+* [SwiftFormat](https://github.com/nicklockwood/SwiftFormat) ⭐ 8,964 | 🐛 301 | 🌐 Swift | 📅 2026-11-27 A code library and command-line formatting tool for reformatting Swift code
 * [Jazzy](https://github.com/realm/jazzy) ⭐ 7,385 | 🐛 74 | 🌐 Ruby | 📅 2026-10-01 Soulful docs for Swift & Objective-C
 * [xctool](https://github.com/facebook/xctool) ⚠️ Archived An extension for Apple's xcodebuild that makes it easier to test iOS and macOS apps.
 * [synx](https://github.com/venmo/synx) ⭐ 6,027 | 🐛 56 | 🌐 Ruby | 📅 2019-07-18 A command-line tool that reorganizes your Xcode project folder to match your Xcode groups
-* [idb](https://github.com/facebook/idb) ⭐ 5,436 | 🐛 203 | 🌐 Swift | 📅 2026-11-28 idb is a flexible command line interface for automating iOS simulators and devices
+* [idb](https://github.com/facebook/idb) ⭐ 5,436 | 🐛 203 | 🌐 Swift | 📅 2026-11-30 idb is a flexible command line interface for automating iOS simulators and devices
 * [xcpretty](https://github.com/supermarin/xcpretty) ⭐ 4,030 | 🐛 121 | 🌐 Ruby | 📅 2025-03-26 Flexible and fast xcodebuild formatter
-* [swift-argument-parser](https://github.com/apple/swift-argument-parser) ⭐ 3,817 | 🐛 164 | 🌐 Swift | 📅 2026-11-27 Open-source library that makes it straightforward to parse command-line arguments in Swift
+* [swift-argument-parser](https://github.com/apple/swift-argument-parser) ⭐ 3,819 | 🐛 163 | 🌐 Swift | 📅 2026-11-30 Open-source library that makes it straightforward to parse command-line arguments in Swift
 * [xcbuild](https://github.com/facebook/xcbuild) ⚠️ Archived xcbuild is an Xcode-compatible build tool with the goal of providing faster builds, better documentation of the build process and running on multiple platforms (macOS, Linux, and Windows)
 * [Kin](https://github.com/Karumi/Kin) ⭐ 1,060 | 🐛 4 | 🌐 Python | 📅 2026-08-10 Simple PBXProj Verifier (If you has problem to git merge the project.pbxproj file)
 * [SwiftRewriter](https://github.com/inamiy/SwiftRewriter) ⭐ 827 | 🐛 7 | 🌐 Swift | 📅 2019-10-16 📝 Swift code formatter using SwiftSyntax.
@@ -102,19 +102,19 @@
 
 ## DEBUG
 
-* [DoraemonKit](https://github.com/didi/DoraemonKit) ⭐ 20,415 | 🐛 276 | 🌐 Java | 📅 2026-11-16 A full-featured App (iOS & Android) development assistant.
+* [DoraemonKit](https://github.com/didi/DoraemonKit) ⭐ 20,413 | 🐛 276 | 🌐 Java | 📅 2026-11-16 A full-featured App (iOS & Android) development assistant.
 * [FLEX](https://github.com/Flipboard/FLEX) ⭐ 14,652 | 🐛 52 | 🌐 Objective-C | 📅 2026-10-18 An in-app debugging and exploration tool for iOS
-* [CocoaLumberjack](https://github.com/CocoaLumberjack/CocoaLumberjack) ⭐ 13,330 | 🐛 6 | 🌐 Objective-C | 📅 2026-11-25 A fast & simple, yet powerful & flexible logging framework for Mac and iOS
+* [CocoaLumberjack](https://github.com/CocoaLumberjack/CocoaLumberjack) ⭐ 13,332 | 🐛 6 | 🌐 Objective-C | 📅 2026-11-25 A fast & simple, yet powerful & flexible logging framework for Mac and iOS
 * [matrix](https://github.com/Tencent/matrix) ⭐ 12,073 | 🐛 408 | 🌐 Java | 📅 2024-07-23 Matrix is a plugin style, non-invasive APM system developed by WeChat.
 * [chisel](https://github.com/facebook/chisel) ⭐ 9,177 | 🐛 50 | 🌐 Python | 📅 2026-03-15 Chisel is a collection of LLDB commands to assist debugging iOS apps.
-* [spy-debugger](https://github.com/wuchangming/spy-debugger) ⭐ 7,619 | 🐛 106 | 🌐 JavaScript | 📅 2025-09-01 WebView,WeChat WebView,Safari Debugger
+* [spy-debugger](https://github.com/wuchangming/spy-debugger) ⭐ 7,620 | 🐛 106 | 🌐 JavaScript | 📅 2025-09-01 WebView,WeChat WebView,Safari Debugger
 * [injectionforxcode](https://github.com/johnno1962/injectionforxcode) ⭐ 6,526 | 🐛 76 | 🌐 Objective-C | 📅 2022-08-04 Injection for Xcode is an Xcode plugin (available via Alcatraz) or AppCode that dynamically inserts new Swift / Objective-C code into a running app in order to speed up your build process
-* [NWPusher](https://github.com/noodlewerk/NWPusher) ⭐ 6,289 | 🐛 28 | 🌐 Objective-C | 📅 2021-03-30 OS X and iOS application and framework to play with the Apple Push Notification service (APNs)
+* [NWPusher](https://github.com/noodlewerk/NWPusher) ⭐ 6,288 | 🐛 28 | 🌐 Objective-C | 📅 2021-03-30 OS X and iOS application and framework to play with the Apple Push Notification service (APNs)
 * [ios-webkit-debug-proxy](https://github.com/google/ios-webkit-debug-proxy) ⭐ 6,214 | 🐛 17 | 🌐 C | 📅 2026-11-11 A DevTools proxy (Chrome Remote Debugging Protocol) for iOS devices (Safari Remote Web Inspector).
-* [PonyDebugger](https://github.com/square/PonyDebugger) ⭐ 5,847 | 🐛 46 | 🌐 Objective-C | 📅 2023-03-18Remote network and data debugging for your native iOS app using Chrome Developer Tools
+* [PonyDebugger](https://github.com/square/PonyDebugger) ⭐ 5,848 | 🐛 46 | 🌐 Objective-C | 📅 2023-03-18Remote network and data debugging for your native iOS app using Chrome Developer Tools
 * [Knuff](https://github.com/KnuffApp/Knuff) ⭐ 5,207 | 🐛 19 | 🌐 Objective-C | 📅 2022-09-04 The debug application for Apple Push Notification Service (APNs).
-* [KSCrash](https://github.com/kstenerud/KSCrash) ⭐ 4,512 | 🐛 43 | 🌐 Objective-C | 📅 2026-11-29 The Ultimate iOS Crash Reporter
-* [GodEye](https://github.com/zixun/GodEye) ⭐ 3,881 | 🐛 10 | 🌐 Swift | 📅 2024-09-22 Automaticly display Log,Crash,Network,ANR,Leak,CPU,RAM,FPS,NetFlow,Folder and etc with one line of code based on Swift. Just like God opened his eyes
+* [KSCrash](https://github.com/kstenerud/KSCrash) ⭐ 4,512 | 🐛 43 | 🌐 Objective-C | 📅 2026-11-30 The Ultimate iOS Crash Reporter
+* [GodEye](https://github.com/zixun/GodEye) ⭐ 3,880 | 🐛 10 | 🌐 Swift | 📅 2024-09-22 Automaticly display Log,Crash,Network,ANR,Leak,CPU,RAM,FPS,NetFlow,Folder and etc with one line of code based on Swift. Just like God opened his eyes
 * [dSYMTools](https://github.com/answer-huang/dSYMTools) ⭐ 3,469 | 🐛 1 | 🌐 C | 📅 2025-10-25 Analyze crash log with DSYM file
 * [LookinServer](https://github.com/QMUI/LookinServer) ⭐ 2,872 | 🐛 40 | 🌐 Objective-C | 📅 2024-07-17 Free macOS app for iOS view debugging
 * [InAppViewDebugger](https://github.com/indragiek/InAppViewDebugger) ⭐ 1,922 | 🐛 2 | 🌐 Swift | 📅 2024-01-02 A UIView debugger (like Reveal or Xcode) that can be embedded in an app for on-device view debugging
@@ -147,15 +147,15 @@
 
 ## Project Analyze
 
-* [swiftlint](https://github.com/realm/SwiftLint) ⭐ 19,805 | 🐛 525 | 🌐 Swift | 📅 2026-11-29 A tool to enforce Swift style and conventions.
+* [swiftlint](https://github.com/realm/SwiftLint) ⭐ 19,808 | 🐛 525 | 🌐 Swift | 📅 2026-11-29 A tool to enforce Swift style and conventions.
 * [periphery](https://github.com/peripheryapp/periphery) ⚠️ Archived Eliminate Unused Swift Code.
 * [FengNiao](https://github.com/onevcat/FengNiao) ⭐ 3,577 | 🐛 24 | 🌐 Swift | 📅 2026-05-09 A command line tool for cleaning unused resources in Xcode.
-* [AssetCatalogTinkerer](https://github.com/insidegui/AssetCatalogTinkerer) ⭐ 2,900 | 🐛 13 | 🌐 Swift | 📅 2026-04-27 An app that lets you open .car files and browse/extract their images.
+* [AssetCatalogTinkerer](https://github.com/insidegui/AssetCatalogTinkerer) ⭐ 2,902 | 🐛 13 | 🌐 Swift | 📅 2026-04-27 An app that lets you open .car files and browse/extract their images.
 * [xcodeproj](https://github.com/tuist/xcodeproj) ⭐ 2,227 | 🐛 24 | 🌐 Swift | 📅 2026-11-24 📝 Read, update and write your Xcode projects <https://tuist.github.io/xcodeproj/>
 * [fui](https://github.com/dblock/fui) ⭐ 2,045 | 🐛 7 | 🌐 Ruby | 📅 2026-11-25 Find unused Objective-C imports.
 * [objc-dependency-visualizer](https://github.com/PaulTaykalo/objc-dependency-visualizer) ⭐ 1,865 | 🐛 18 | 🌐 JavaScript | 📅 2020-04-28 Objective-C and Swift dependency visualizer. It's tool that helps to visualize current state of your project. It's really easy to see how tight your classes are coupled.
 * [cartool](https://github.com/steventroughtonsmith/cartool) ⚠️ Archived Export images from OS X / iOS .car CoreUI archives
-* [Pecker](https://github.com/woshiccm/Pecker.git) ⭐ 1,458 | 🐛 12 | 🌐 Swift | 📅 2022-04-08 A tool to detect unused Swift code based on [IndexStoreDB](https://github.com/apple/indexstore-db.git) ⭐ 422 | 🐛 19 | 🌐 C++ | 📅 2026-11-27 and [SwiftSyntax](https://github.com/apple/swift-syntax.git) ⭐ 3,725 | 🐛 199 | 🌐 Swift | 📅 2026-11-27.
+* [Pecker](https://github.com/woshiccm/Pecker.git) ⭐ 1,458 | 🐛 12 | 🌐 Swift | 📅 2022-04-08 A tool to detect unused Swift code based on [IndexStoreDB](https://github.com/apple/indexstore-db.git) ⭐ 422 | 🐛 19 | 🌐 C++ | 📅 2026-11-30 and [SwiftSyntax](https://github.com/apple/swift-syntax.git) ⭐ 3,727 | 🐛 199 | 🌐 Swift | 📅 2026-11-30.
 * [objc\_dep](https://github.com/nst/objc_dep) ⭐ 1,347 | 🐛 5 | 🌐 Python | 📅 2024-01-19 Graph the import dependencies in an Objective-C project
 * [IBAnalyzer](https://github.com/fastred/IBAnalyzer) ⚠️ Archived Find common xib and storyboard-related problems without running your app or writing unit tests.
 * [objc\_cover](https://github.com/nst/objc_cover) ⚠️ Archived Quick Python script over otool to help spotting potentially unused methods in Objective-C Mach-O executable files
@@ -168,8 +168,8 @@
 
 ## Network
 
-* [Lantern](https://github.com/getlantern/lantern) ⭐ 16,977 | 🐛 37 | 🌐 Dart | 📅 2026-11-27 Lantern delivers fast access to the open Internet
-* [iperf](https://github.com/esnet/iperf) ⭐ 8,911 | 🐛 268 | 🌐 C | 📅 2026-11-25 iperf3: A TCP, UDP, and SCTP network bandwidth measurement tool
+* [Lantern](https://github.com/getlantern/lantern) ⭐ 16,981 | 🐛 36 | 🌐 Dart | 📅 2026-11-30 Lantern delivers fast access to the open Internet
+* [iperf](https://github.com/esnet/iperf) ⭐ 8,921 | 🐛 268 | 🌐 C | 📅 2026-11-25 iperf3: A TCP, UDP, and SCTP network bandwidth measurement tool
 * [GCDWebServer](https://github.com/swisspol/GCDWebServer) ⚠️ Archived GCDWebServer is a modern and lightweight GCD based HTTP 1.1 server designed to be embedded in iOS, macOS & tvOS apps.
 * [Bagel](https://github.com/yagiz/Bagel) ⭐ 4,425 | 🐛 36 | 🌐 Swift | 📅 2024-08-20 a little native network debugging tool for iOS
 * [netfox](https://github.com/kasketis/netfox) ⭐ 3,753 | 🐛 48 | 🌐 Swift | 📅 2024-03-21 A lightweight, one line setup, iOS / OSX network debugging library! 🦊
@@ -192,10 +192,10 @@
 
 ## Compiler
 
-* [emscripten](https://github.com/kripken/emscripten) ⭐ 27,799 | 🐛 2,560 | 🌐 C++ | 📅 2026-11-29 An LLVM-to-JavaScript Compiler
-* [bazel](https://github.com/bazelbuild/bazel) ⭐ 26,156 | 🐛 2,172 | 🌐 Java | 📅 2026-11-28 A fast, scalable, multi-language and extensible build system
+* [emscripten](https://github.com/kripken/emscripten) ⭐ 27,799 | 🐛 2,528 | 🌐 C++ | 📅 2026-11-30 An LLVM-to-JavaScript Compiler
+* [bazel](https://github.com/bazelbuild/bazel) ⭐ 26,160 | 🐛 2,160 | 🌐 Java | 📅 2026-11-30 A fast, scalable, multi-language and extensible build system
   * [PodToBUILD](https://github.com/pinterest/PodToBUILD) ⭐ 330 | 🐛 79 | 🌐 Swift | 📅 2023-09-21 An easy way to build CocoaPods with Bazel by Pinterest
-* [antlr4](https://github.com/antlr/antlr4) ⭐ 19,055 | 🐛 1,109 | 🌐 Java | 📅 2026-10-30 ANTLR (ANother Tool for Language Recognition) is a powerful parser generator for reading, processing, executing, or translating structured text or binary files. <http://antlr.org>
+* [antlr4](https://github.com/antlr/antlr4) ⭐ 19,056 | 🐛 1,109 | 🌐 Java | 📅 2026-10-30 ANTLR (ANother Tool for Language Recognition) is a powerful parser generator for reading, processing, executing, or translating structured text or binary files. <http://antlr.org>
 * [BuildTimeAnalyzer-for-Xcode](https://github.com/RobertGummesson/BuildTimeAnalyzer-for-Xcode) ⭐ 4,340 | 🐛 18 | 🌐 Swift | 📅 2026-03-08 Build Time Analyzer for Swift
 * [Optimizing-Swift-Build-Times](https://github.com/fastred/Optimizing-Swift-Build-Times) ⭐ 3,580 | 🐛 5 | 🌐 Swift | 📅 2019-02-01 Collection of advice on optimizing compile times of Swift projects.
 * [SourceKitten](https://github.com/jpsim/SourceKitten) ⭐ 2,429 | 🐛 103 | 🌐 Swift | 📅 2026-11-18 An adorable little framework and command line tool for interacting with SourceKit.
@@ -210,7 +210,7 @@
 ## Test
 
 * [Quick](https://github.com/Quick/Quick) ⭐ 9,822 | 🐛 49 | 🌐 Swift | 📅 2026-05-18 The Swift (and Objective-C) testing framework.
-* [libimobiledevice](https://github.com/libimobiledevice/libimobiledevice) ⭐ 8,397 | 🐛 849 | 🌐 C | 📅 2026-11-25 A cross-platform protocol library to communicate with iOS devices
+* [libimobiledevice](https://github.com/libimobiledevice/libimobiledevice) ⭐ 8,399 | 🐛 849 | 🌐 C | 📅 2026-11-25 A cross-platform protocol library to communicate with iOS devices
 * [KIF](https://github.com/kif-framework/KIF) ⭐ 6,247 | 🐛 56 | 🌐 Objective-C | 📅 2026-10-20 Keep It Functional - An iOS Functional Testing Framework
 * [EarlGrey](https://github.com/google/EarlGrey) ⭐ 5,704 | 🐛 263 | 🌐 Objective-C | 📅 2026-11-25 🍵 iOS UI Automation Test Framework
 * [swift-snapshot-testing](https://github.com/pointfreeco/swift-snapshot-testing) ⭐ 4,401 | 🐛 227 | 🌐 Swift | 📅 2026-10-21 📸 Delightful Swift snapshot testing
@@ -233,13 +233,13 @@
 
 ## Reverse engineering
 
-* [objection](https://github.com/sensepost/objection) ⭐ 9,542 | 🐛 58 | 🌐 Python | 📅 2026-10-27 Assess mobile applications and their security posture without the need for a jailbroken or rooted mobile device.
-* [capstone](https://github.com/aquynh/capstone) ⭐ 9,228 | 🐛 353 | 🌐 C | 📅 2026-11-26 Capstone disassembly/disassembler framework
+* [objection](https://github.com/sensepost/objection) ⭐ 9,545 | 🐛 58 | 🌐 Python | 📅 2026-10-27 Assess mobile applications and their security posture without the need for a jailbroken or rooted mobile device.
+* [capstone](https://github.com/aquynh/capstone) ⭐ 9,230 | 🐛 355 | 🌐 C | 📅 2026-11-26 Capstone disassembly/disassembler framework
 * [iOS-Runtime-Headers](https://github.com/nst/iOS-Runtime-Headers) ⚠️ Archived iOS Objective-C headers as derived from runtime introspection
-* [MonkeyDev](https://github.com/AloneMonkey/MonkeyDev) ⭐ 6,816 | 🐛 187 | 🌐 Python | 📅 2026-11-02 CaptainHook Tweak、Logos Tweak and Command-line Tool、Patch iOS Apps, Without Jailbreak.
+* [MonkeyDev](https://github.com/AloneMonkey/MonkeyDev) ⭐ 6,817 | 🐛 187 | 🌐 Python | 📅 2026-11-02 CaptainHook Tweak、Logos Tweak and Command-line Tool、Patch iOS Apps, Without Jailbreak.
 * [ios-app-signer](https://github.com/DanTheMan827/ios-app-signer) ⭐ 6,350 | 🐛 123 | 🌐 Objective-C | 📅 2026-09-17 This is an app for OS X that can (re)sign apps and bundle them into ipa files that are ready to be installed on an iOS device.
 * [fishhook](https://github.com/facebook/fishhook) ⭐ 5,442 | 🐛 39 | 🌐 C | 📅 2024-08-01 A library that enables dynamically rebinding symbols in Mach-O binaries running on iOS. You can use fishhook to hook C function.
-* [theos](https://github.com/theos/theos) ⭐ 4,952 | 🐛 71 | 🌐 Makefile | 📅 2026-11-29 Unified cross-platform Makefile system
+* [theos](https://github.com/theos/theos) ⭐ 4,951 | 🐛 71 | 🌐 Makefile | 📅 2026-11-29 Unified cross-platform Makefile system
 * [Clutch](https://github.com/KJCracks/Clutch) ⭐ 3,832 | 🐛 43 | 🌐 Objective-C | 📅 2024-11-15 Fast iOS executable dumper
 * [iReSign](https://github.com/maciekish/iReSign) ⭐ 3,614 | 🐛 81 | 🌐 Objective-C | 📅 2023-12-01 iReSign allows iDevice app bundles (.ipa) files to be signed or resigned with a digital certificate from Apple for distribution.
 * [dumpdecrypted](https://github.com/stefanesser/dumpdecrypted) ⭐ 3,035 | 🐛 21 | 🌐 C | 📅 2017-10-26 Dumps decrypted mach-o files from encrypted iPhone applications from memory to disk. This tool is necessary for security researchers to be able to look under the hood of encryption.
@@ -279,7 +279,7 @@
 
 ## App Guard
 
-* [obfuscator](https://github.com/obfuscator-llvm/obfuscator) ⭐ 4,399 | 🐛 96 | 📅 2023-10-20 obfuscator
+* [obfuscator](https://github.com/obfuscator-llvm/obfuscator) ⭐ 4,398 | 🐛 96 | 📅 2023-10-20 obfuscator
 * [swiftshield](https://github.com/rockbruno/swiftshield) ⭐ 2,553 | 🐛 57 | 🌐 Swift | 📅 2022-11-20 Swift Obfuscator that protects iOS apps against reverse engineering attacks.
 * [ios-class-guard](https://github.com/Polidea/ios-class-guard) ⭐ 1,655 | 🐛 35 | 🌐 Objective-C | 📅 2020-01-04 Simple Objective-C obfuscator for Mach-O executables
 * [Obfuscator-iOS](https://github.com/pjebs/Obfuscator-iOS) ⭐ 672 | 🐛 4 | 🌐 Objective-C | 📅 2021-02-13 Secure your app by obfuscating all the hard-coded security-sensitive strings.
@@ -298,12 +298,12 @@
 
 ## Other
 
-* [fastlane](https://github.com/fastlane/fastlane) ⭐ 42,539 | 🐛 575 | 🌐 Ruby | 📅 2026-11-29 Automate building and releasing your iOS and Android apps
-* [UTM](https://github.com/utmapp/UTM) ⭐ 37,125 | 🐛 1,036 | 🌐 Swift | 📅 2026-11-18 Virtual machines for iOS
-* [lottie-ios](https://github.com/airbnb/lottie-ios) ⭐ 26,955 | 🐛 47 | 🌐 Swift | 📅 2026-11-24 An iOS library to natively render After Effects vector animations
+* [fastlane](https://github.com/fastlane/fastlane) ⭐ 42,542 | 🐛 552 | 🌐 Ruby | 📅 2026-11-30 Automate building and releasing your iOS and Android apps
+* [UTM](https://github.com/utmapp/UTM) ⭐ 37,131 | 🐛 1,040 | 🌐 Swift | 📅 2026-11-18 Virtual machines for iOS
+* [lottie-ios](https://github.com/airbnb/lottie-ios) ⭐ 26,962 | 🐛 47 | 🌐 Swift | 📅 2026-11-30 An iOS library to natively render After Effects vector animations
 * [jazzy](https://github.com/realm/jazzy) ⭐ 7,385 | 🐛 74 | 🌐 Ruby | 📅 2026-10-01 Soulful docs for Swift & Objective-C
-* [danger](https://github.com/danger/danger) ⭐ 5,697 | 🐛 63 | 🌐 Ruby | 📅 2026-11-29 Formalize your Pull Request etiquette.
-* [public-apis](https://github.com/toddmotto/public-apis) ⭐ 2,742 | 🐛 13 | 📅 2024-06-23 A collective list of public JSON APIs。
+* [danger](https://github.com/danger/danger) ⭐ 5,699 | 🐛 61 | 🌐 Ruby | 📅 2026-11-30 Formalize your Pull Request etiquette.
+* [public-apis](https://github.com/toddmotto/public-apis) ⭐ 2,742 | 🐛 12 | 📅 2024-06-23 A collective list of public JSON APIs。
 * [XcodeCleaner](https://github.com/waylybaye/XcodeCleaner) ⚠️ Archived Cleaner for Xcode.app built with react-native-macos
 * [Xcode Projects](https://github.com/DKalachniuk/XcodeProjects) ⭐ 216 | 🐛 2 | 🌐 Swift | 📅 2023-07-14 - Open quickly your Xcode projects and very handy for cocoapods. Do pod install and pod update in 2 clicks
 * [SkrybaMD](https://github.com/robertherdzik/SkrybaMD) ⭐ 19 | 🐛 1 | 🌐 Swift | 📅 2021-12-18 - Markdown Documentation generator. If your team need easy way to maintain and create documentation, this generator is for you.
@@ -335,4 +335,4 @@
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
